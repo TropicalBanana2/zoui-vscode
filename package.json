@@ -1,0 +1,29 @@
+{
+  "name": "zoui-support",
+  "displayName": "ZOUI Support",
+  "description": "IntelliSense, hover docs, and 20+ snippets for the ZOUI Discord-style UI library for zombs.io userscripts",
+  "version": "1.0.0",
+  "publisher": "zoui",
+  "engines": { "vscode": "^1.75.0" },
+  "categories": ["Other", "Snippets", "Programming Languages"],
+  "keywords": ["zoui", "zombs.io", "userscript", "ui", "autocomplete", "intellisense", "snippets"],
+  "activationEvents": ["onLanguage:javascript"],
+  "main": "./extension.js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/TropicalBanana2/zoui-vscode"
+  },
+  "bugs": {
+    "url": "https://github.com/TropicalBanana2/zoui-vscode/issues"
+  },
+  "homepage": "https://github.com/TropicalBanana2/zoui-vscode#readme",
+  "contributes": {
+    "snippets": [
+      {
+        "language": "javascript",
+        "path": "./snippets.json"
+      }
+    ]
+  },
+  "license": "MIT"
+}
